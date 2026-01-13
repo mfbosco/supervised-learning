@@ -11,12 +11,14 @@ Este repositório contém implementações de técnicas de aprendizado de máqui
 ```
 .
 ├── 1-FraudDetection/              # Atividade 1: Detecção de Fraude
-│   ├── Atividade1_final.ipynb    # Notebook principal
+│   ├── Atividade1_final.ipynb     # Notebook principal
+|   ├── atividade1-relatorio.pdf   # Relatório com resultados e exercícios teóricos
 │   └── figs/                      # Figuras e visualizações
 │
 └── 2-RegressionAndEssembles/      # Atividade 2: Regressão e Ensembles
-    ├── atividade2 - final.ipynb  # Notebook principal
-    └── imagens/                   # Figuras e visualizações
+    ├── atividade2 - final.ipynb   # Notebook principal
+    ├── atividade2-relatorio.pdf   # Relatório com resultados e exercícios teóricos
+    └── figs/                      # Figuras e visualizações
 ```
 
 ## 🎯 Atividades
