@@ -1,4 +1,4 @@
-# MO432 - Aprendizado de Máquina
+# MO432 - Aprendizado Supervisionado
 
 Repositório contendo os projetos práticos desenvolvidos na disciplina MO432 (Aprendizado Supervisionado) do programa de mestrado em Ciências da Computação da Unicamp.
 
